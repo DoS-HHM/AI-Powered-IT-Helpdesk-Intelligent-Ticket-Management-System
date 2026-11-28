@@ -1,4 +1,5 @@
-# 📡 AI-Powered IT Ticket Management System
+# 📡 AI-Powered-IT-Helpdesk-Intelligent-Ticket-Management-System
+
 
 A modern IT helpdesk platform that uses **AI + vector embeddings** to automatically classify, route, and assign tickets — eliminating manual workload and ensuring faster resolution.
 
