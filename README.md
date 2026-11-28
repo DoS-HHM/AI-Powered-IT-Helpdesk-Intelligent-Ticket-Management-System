@@ -95,6 +95,3 @@ Open the local URL printed by Vite. Make sure the frontend's API configuration p
 - The backend includes an IMAP listener that checks and parses unread mailbox messages. In the current implementation, it logs the message content; it does **not** automatically create support tickets from emails.
 - External services such as Gemini and Pinecone must be configured for the AI and semantic-search features to work.
 
-## Acknowledgement
-
-This project is based on the implementation in the [original AI-Based Centralized IT Ticketing System repository](https://github.com/adityasingh9170843/AI-Based-Centralized-IT-Ticketing-System). Please retain appropriate attribution and verify the original project's usage terms before redistributing or publishing a copy.
